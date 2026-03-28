@@ -1,0 +1,40 @@
+html {
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+
+}
+
+.heading {
+    padding: auto;
+    align-items: center;
+    color: white;
+    background-color: rgb(133, 10, 10);
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+}
+
+.logo_siman img {
+    height: 2em;
+    display: block;
+    margin: 1em;
+}
+
+.container .heading .naveg_{
+    width: 40vw;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.main_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: auto;
+
+}
