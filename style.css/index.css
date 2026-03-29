@@ -125,10 +125,29 @@ body{
 
 .container_product {
     display: grid;
-    background-color: white;
+    background-color: #f7f7f7;
     grid-template-columns: repeat(4, 1fr);
     gap: 2rem;
     padding: 4rem 10%;
+    align-items: center;
+    text-align: center;
+   
+    
+}
+
+.product {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1.5rem
+    justify-content: space-between;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+}
+
+.product:hover {
+    transform: translateY(-5px);
 }
 
 .product_imag {
@@ -136,6 +155,7 @@ body{
     height: 150px;
     margin-bottom: 1rem;
     object-fit: contain;
+    ;
 }
 
 .btn_carrito{
@@ -143,7 +163,24 @@ body{
     color: white;
     border: none;
     border-radius: 2rem;
+    font-size: 0.8rem;
+    
+
+}
+
+.btn_carrito:hover{
+    background-color: rgb(102, 6, 6);
+}
+
+.precio_antes{
+    font-size: 0.8rem;
+    text-decoration: line-through;
+    display: inline-block;
     
 }
 
-
+.precio_ahora {
+    font-size: 1.1rem;
+    font-weight: bold;
+    display: inline-block;
+}
