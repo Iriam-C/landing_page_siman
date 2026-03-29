@@ -40,10 +40,11 @@ body{
 
 .enlaces {
     color: white;
-    font-size: 1.2em;
+    font-size: 1em;
     font-weight: bold;
     text-decoration: none;
     margin: 1em;
+    font-family: "Montagu Slab", serif;
 }
 
 .enlaces:hover{
@@ -110,6 +111,7 @@ body{
     text-decoration: none;
     padding: 0.7rem 1.5rem;
     border-radius: 2em;
+    font-family: "Montagu Slab", serif;
 
 }
 
@@ -207,7 +209,11 @@ body{
     background-color: ;
     display: flex;
     justify-content: space-between;
-    padding: 1rem 30%;
-    font-size: 0.9rem;
+    padding: 1rem 25%;
+    font-size: 0.8rem;
     color: hsl(0, 1%, 37%);
+}
+
+._footer strong {
+    color: var(--primary-color);
 }

@@ -1,0 +1,133 @@
+:root {
+    --primary-color: rgb(133, 10, 10);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f7f7f7;
+}
+
+.heading {
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+    color: white;
+}
+
+.logo_siman img {
+    height: 1.5em;
+    display: block;
+}
+
+.naveg_ {
+    display: flex;
+    gap: 2rem;
+}
+
+.enlaces {
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlaces:hover {
+    color: gray;
+}
+
+.texto_promociones {
+    text-align: center;
+    padding: 4rem 10% 2rem 10%;
+}
+
+.texto_promociones h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.texto_promociones p {
+    color: #666;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+.container_product {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    padding: 2rem 10% 5rem 10%;
+}
+
+.product {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.product_imag {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 1.5rem;
+}
+
+.product h3 {
+    width: 100%;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.precio_antes {
+    width: 100%;
+    font-size: 0.8rem;
+    text-decoration: line-through;
+    color: #888;
+    margin: 0;
+}
+
+.precio_ahora {
+    width: 100%;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0.2rem 0 1.5rem 0;
+}
+
+.btn_carrito {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 2rem;
+    padding: 1rem;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.main-footer {
+    background-color: #f1f1f1;
+    border-top: 1px solid #ddd;
+    padding: 2rem 10%;
+}
+
+._footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+._footer strong {
+    color: var(--primary-color);
+}
