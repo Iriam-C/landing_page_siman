@@ -1,3 +1,8 @@
+
+:root{
+    --primary-color:rgb(133, 10, 10);
+}
+
 html {
     padding: 0;
     margin: 0;
@@ -67,6 +72,8 @@ body{
     align-items: flex-start;   
     flex: 1;
     padding-top: 0.3rem;
+    
+    
 
 }
 
@@ -75,6 +82,7 @@ body{
     color: black;
     margin-bottom: 1rem;
     line-height: 0.5;
+    
     
 }
 
@@ -113,4 +121,29 @@ body{
     height: auto;
     margin-left: 2em;
 }
+
+
+.container_product {
+    display: grid;
+    background-color: white;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    padding: 4rem 10%;
+}
+
+.product_imag {
+    width: 100%;
+    height: 150px;
+    margin-bottom: 1rem;
+    object-fit: contain;
+}
+
+.btn_carrito{
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 2rem;
+    
+}
+
 
