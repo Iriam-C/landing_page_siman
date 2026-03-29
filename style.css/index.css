@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Montagu+Slab:opsz,wght@16..144,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 
 :root{
     --primary-color:rgb(133, 10, 10);
@@ -9,6 +11,7 @@ html {
 }
 
 body{
+    font-family: "Montserrat", sans-serif;
     margin: 0;
     padding: 0;
 }
@@ -167,6 +170,7 @@ body{
     border-radius: 2rem;
     font-size: 0.8rem;
     margin: 2rem;
+    padding: 0.8rem 1rem;
     
 
 }
@@ -191,4 +195,19 @@ body{
     display: inline-block;
     text-align: left;
     margin-left: 1.2em;
+}
+
+.main-footer{
+    width: 100%;
+    margin-top: 2rem;
+
+}
+
+._footer{
+    background-color: ;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 30%;
+    font-size: 0.9rem;
+    color: hsl(0, 1%, 37%);
 }
