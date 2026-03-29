@@ -1,51 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Montagu+Slab:opsz,wght@16..144,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 :root {
     --primary-color: rgb(133, 10, 10);
 }
 
+html {
+    padding: 0;
+    margin: 0;
+}
+
 body {
+    font-family: "Montserrat", sans-serif;
     margin: 0;
     padding: 0;
-    font-family: 'Open Sans', sans-serif;
     background-color: #f7f7f7;
 }
 
+.container {
+    width: 100%;
+}
+
 .heading {
-    background-color: var(--primary-color);
+    padding: auto;
+    align-items: center;
+    color: white;
+    background-color: rgb(133, 10, 10);
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 1rem 10%;
-    color: white;
+    margin: 0;
 }
 
 .logo_siman img {
-    height: 1.5em;
+    height: 1em;
     display: block;
-}
-
-.naveg_ {
-    display: flex;
-    gap: 2rem;
+    margin: 1em;
+    margin-left: 15em;
 }
 
 .enlaces {
     color: white;
-    font-size: 1.1em;
+    font-size: 1em;
     font-weight: bold;
     text-decoration: none;
+    margin: 1em;
+    font-family: "Montagu Slab", serif;
 }
 
 .enlaces:hover {
     color: gray;
 }
 
+.container .heading .naveg_ {
+    width: 40vw;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+/* Estilo para el encabezado de la página de promociones */
 .texto_promociones {
     text-align: center;
-    padding: 4rem 10% 2rem 10%;
+    padding: 4rem 10% 1rem 10%;
 }
 
 .texto_promociones h1 {
-    font-family: 'Montserrat', sans-serif;
+    font-family: "Montserrat", sans-serif;
     font-size: 2.5rem;
     margin: 0;
 }
@@ -56,50 +75,46 @@ body {
     margin-top: 0.5rem;
 }
 
+/* Grid adaptado a 3 columnas para promociones */
 .container_product {
     display: grid;
+    background-color: #f7f7f7;
     grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
-    padding: 2rem 10% 5rem 10%;
+    padding: 2rem 10% 4rem 10%;
+    align-items: center;
+    text-align: center;
 }
 
 .product {
-    background-color: white;
-    padding: 2rem;
-    border-radius: 1rem;
     display: flex;
     flex-direction: column;
-    align-items: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    text-align: left;
+    background-color: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    justify-content: space-between;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.product:hover {
+    transform: translateY(-5px);
 }
 
 .product_imag {
     width: 100%;
-    height: 180px;
+    height: 150px;
+    margin-bottom: 1rem;
     object-fit: contain;
-    margin-bottom: 1.5rem;
+    align-self: center;
+    margin-top: 1rem;
 }
 
 .product h3 {
-    width: 100%;
     font-size: 1rem;
     margin-bottom: 0.5rem;
-}
-
-.precio_antes {
-    width: 100%;
-    font-size: 0.8rem;
-    text-decoration: line-through;
-    color: #888;
-    margin: 0;
-}
-
-.precio_ahora {
-    width: 100%;
-    font-size: 1.2rem;
-    font-weight: bold;
-    margin: 0.2rem 0 1.5rem 0;
+    text-align: left;
+    margin-left: 1.2em;
 }
 
 .btn_carrito {
@@ -107,25 +122,48 @@ body {
     color: white;
     border: none;
     border-radius: 2rem;
-    padding: 1rem;
-    width: 100%;
-    font-weight: bold;
+    font-size: 0.8rem;
+    margin: 1.5rem 1rem 0.5rem 1rem;
+    padding: 0.8rem 1rem;
     cursor: pointer;
-    text-transform: uppercase;
+}
+
+.btn_carrito:hover {
+    background-color: rgb(102, 6, 6);
+}
+
+.precio_antes {
+    font-size: 0.8rem;
+    text-decoration: line-through;
+    display: inline-block;
+    text-align: left;
+    margin-left: 1.5em;
+    margin-bottom: 2px;
+    color: gray;
+}
+
+.precio_ahora {
+    font-size: 1.1rem;
+    font-weight: bold;
+    display: inline-block;
+    text-align: left;
+    margin-left: 1.2em;
+    color: black;
 }
 
 .main-footer {
-    background-color: #f1f1f1;
+    width: 100%;
+    margin-top: 2rem;
     border-top: 1px solid #ddd;
-    padding: 2rem 10%;
 }
 
 ._footer {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    padding: 1.5rem 25%;
     font-size: 0.8rem;
-    color: #666;
+    color: hsl(0, 1%, 37%);
+    background-color: white;
 }
 
 ._footer strong {

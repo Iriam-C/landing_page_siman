@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Montagu+Slab:opsz,wght@16..144,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: rgb(133, 10, 10);
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7;
+}
+
+.container {
+    width: 100%;
+}
+
+.heading {
+    padding: auto;
+    align-items: center;
+    color: white;
+    background-color: rgb(133, 10, 10);
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+}
+
+.logo_siman img {
+    height: 1em;
+    display: block;
+    margin: 1em;
+    margin-left: 15em;
+}
+
+.naveg_ {
+    width: 40vw;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.enlaces {
+    color: white;
+    font-size: 1em;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 1em;
+    font-family: "Montagu Slab", serif;
+}
+
+.enlaces:hover {
+    color: gray;
+}
+
+main {
+    min-height: 60vh; /* Para que el footer no suba demasiado si no hay contenido */
+    padding: 4rem 10%;
+}
+
+.main-footer {
+    width: 100%;
+    margin-top: 2rem;
+}
+
+._footer {
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 25%;
+    font-size: 0.8rem;
+    color: hsl(0, 1%, 37%);
+    border-top: 1px solid #ddd;
+}
+
+._footer strong {
+    color: var(--primary-color);
+}
