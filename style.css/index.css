@@ -143,6 +143,7 @@ body{
     padding: 1.5rem
     justify-content: space-between;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    
 
 }
 
@@ -155,7 +156,8 @@ body{
     height: 150px;
     margin-bottom: 1rem;
     object-fit: contain;
-    ;
+    align-self: center;
+    margin-top: 1rem;
 }
 
 .btn_carrito{
@@ -164,6 +166,7 @@ body{
     border: none;
     border-radius: 2rem;
     font-size: 0.8rem;
+    margin: 2rem;
     
 
 }
@@ -176,6 +179,9 @@ body{
     font-size: 0.8rem;
     text-decoration: line-through;
     display: inline-block;
+    text-align: left;
+    margin-left: 1em;
+    margin-bottom: 2px;
     
 }
 
@@ -183,4 +189,6 @@ body{
     font-size: 1.1rem;
     font-weight: bold;
     display: inline-block;
+    text-align: left;
+    margin-left: 1.2em;
 }
