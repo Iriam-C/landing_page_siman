@@ -53,8 +53,8 @@ body {
 }
 
 main {
-    min-height: 60vh; /* Para que el footer no suba demasiado si no hay contenido */
-    padding: 4rem 10%;
+    min-height: 60vh;
+    padding: 0;
 }
 
 .main-footer {
@@ -74,4 +74,41 @@ main {
 
 ._footer strong {
     color: var(--primary-color);
+}
+
+.main_contacto{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    padding: 4rem 10% 2rem 10%;
+    background-color: #f7f7f7;
+}
+
+.main_contacto h1 {
+    font-size: 2rem;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    padding: 4rem 10% 2rem 10%;
+
+}
+
+.cont_subt{
+    margin: 0.5rem 0 2rem 0;
+    font-size: 1rem;
+}
+
+.container_map{
+    margin: 2em auto;
+}
+.mapa{
+    height: 40vh;
+    width: 50vw;
+}
+
+.redes_sociales {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    font-size: 0.8rem;
 }
