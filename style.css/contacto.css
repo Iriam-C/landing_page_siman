@@ -81,29 +81,34 @@ main {
     flex-direction: column;
     text-align: center;
     align-items: center;
-    padding: 4rem 10% 2rem 10%;
+    padding: 2rem 0 ;
     background-color: #f7f7f7;
 }
 
 .main_contacto h1 {
-    font-size: 2rem;
+    font-size: 2.5rem;
     margin: 0;
     font-family: "Montserrat", sans-serif;
-    padding: 4rem 10% 2rem 10%;
+    padding: 0;
 
 }
 
 .cont_subt{
-    margin: 0.5rem 0 2rem 0;
+   margin-bottom: 0;
     font-size: 1rem;
 }
+   
 
 .container_map{
     margin: 2em auto;
 }
+
 .mapa{
     height: 40vh;
     width: 50vw;
+    display: block;
+    margin: 0 auto 2rem auto;
+
 }
 
 .redes_sociales {
@@ -111,4 +116,48 @@ main {
     justify-content: center;
     gap: 4rem;
     font-size: 0.8rem;
+}
+
+
+@media (max-width: 768px) {
+    .logo_siman img {
+        margin-left: 0;
+        margin: 1rem auto;
+    }
+
+    .heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .naveg_ {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 1rem;
+    }
+
+    .main_contacto h1 {
+        font-size: 1.8rem;
+        padding: 2rem 1rem 0 1rem;
+    }
+
+    .mapa {
+        width: 90vw;
+        height: 300px;
+    }
+
+    .redes_sociales {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+        padding-bottom: 2rem;
+    }
+
+    ._footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1rem;
+    }
 }

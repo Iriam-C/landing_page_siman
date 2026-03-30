@@ -214,3 +214,66 @@ body{
 ._footer strong {
     color: var(--primary-color);
 }
+
+
+
+
+@media (max-width: 768px) {
+    .logo_siman img {
+        margin-left: 0;
+        margin: 1rem auto;
+    }
+
+    .heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container .heading .naveg_ {
+        width: 100%;
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 1rem;
+    }
+
+    .main_container {
+        flex-direction: column;
+        height: auto;
+        padding: 2rem 5%;
+        text-align: center;
+    }
+
+    .in_productos {
+        padding: 1rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .main_container .in_productos .main-text {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    #t_1, #t_2 {
+        line-height: 1.4;
+        margin-bottom: 1.5rem;
+    }
+
+    #img_2 {
+        width: 80%;
+        margin-left: 0;
+        margin-top: 2rem;
+    }
+
+    .container_product {
+        grid-template-columns: 1fr;
+        padding: 2rem 10%;
+    }
+
+    ._footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1.5rem 10%;
+    }
+}

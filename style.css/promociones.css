@@ -57,7 +57,7 @@ body {
     margin: 0 auto;
 }
 
-/* Estilo para el encabezado de la página de promociones */
+
 .texto_promociones {
     text-align: center;
     padding: 4rem 10% 1rem 10%;
@@ -75,7 +75,7 @@ body {
     margin-top: 0.5rem;
 }
 
-/* Grid adaptado a 3 columnas para promociones */
+
 .container_product {
     display: grid;
     background-color: #f7f7f7;
@@ -168,4 +168,49 @@ body {
 
 ._footer strong {
     color: var(--primary-color);
+}
+
+
+@media (max-width: 768px) {
+    .logo_siman img {
+        margin-left: 0;
+        margin: 1rem auto;
+    }
+
+    .heading {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .container .heading .naveg_ {
+        width: 100%;
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 1rem;
+    }
+
+    .texto_promociones {
+        padding: 2rem 5% 1rem 5%;
+    }
+
+    .texto_promociones h1 {
+        font-size: 1.8rem;
+    }
+
+    .container_product {
+        grid-template-columns: 1fr;
+        padding: 1rem 10% 3rem 10%;
+        gap: 1.5rem;
+    }
+
+    .product {
+        padding: 1rem;
+    }
+
+    ._footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        padding: 1.5rem 10%;
+    }
 }
