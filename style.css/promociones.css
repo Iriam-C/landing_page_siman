@@ -160,16 +160,82 @@ body {
 ._footer {
     display: flex;
     justify-content: space-between;
-    padding: 1.5rem 25%;
+    padding: 2rem 25%;
     font-size: 0.8rem;
     color: hsl(0, 1%, 37%);
     background-color: white;
+    border-top: 1px solid #eee;
 }
 
 ._footer strong {
     color: var(--primary-color);
 }
 
+
+.suscripcion_seccion {
+    background-color: #f4f4f4;
+    padding: 4rem 10%;
+    text-align: center;
+    border-top: 1px solid #ddd;
+    margin: 0;
+}
+
+.suscripcion_seccion h3 {
+    font-family: "Montagu Slab", serif;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.suscripcion_seccion p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.form_suscripcion {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+}
+
+.form_suscripcion input {
+    padding: 0.8rem 1rem;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+}
+
+.form_suscripcion button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 5px 5px 0;
+    transition: background 0.3s;
+}
+
+.form_suscripcion button:hover {
+    background-color: var(--primary-color);
+}
+
+.main-footer {
+    width: 100%;
+    background-color: white;
+    margin: 0;
+}
+
+._footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 2.5rem 20%;
+    font-size: 0.8rem;
+    color: hsl(0, 1%, 37%);
+    background-color: white;
+    border-top: 1px solid #ddd;
+}
 
 @media (max-width: 768px) {
     .logo_siman img {
@@ -193,24 +259,32 @@ body {
         padding: 2rem 5% 1rem 5%;
     }
 
-    .texto_promociones h1 {
-        font-size: 1.8rem;
-    }
-
     .container_product {
         grid-template-columns: 1fr;
         padding: 1rem 10% 3rem 10%;
         gap: 1.5rem;
     }
 
-    .product {
-        padding: 1rem;
+    .form_suscripcion {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .form_suscripcion input, 
+    .form_suscripcion button {
+        width: 90%;
+        border-radius: 5px;
+    }
+
+    .suscripcion_seccion {
+        padding: 2.5rem 5%;
     }
 
     ._footer {
         flex-direction: column;
         text-align: center;
-        gap: 1rem;
-        padding: 1.5rem 10%;
+        gap: 1.5rem;
+        padding: 2rem 5%;
     }
 }
